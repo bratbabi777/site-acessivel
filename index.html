@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Meu Site Acessível</title>
+
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+            padding: 0 20px;
+        }
+
+        h1,
+        h2 {
+            color: #1c3d5a;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        header {
+            background-color: #2a8baf;
+            color: #fff;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        nav ul {
+            list-style-type: none;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 20px;
+            margin: 0 10px;
+            background-color: #005e75;
+            border-radius: 5px;
+        }
+
+        nav a:hover,
+        nav a:focus {
+            background-color: #006f8e;
+            outline: 3px solid #ffbf47; /* Foco visível */
+        }
+
+        main {
+            background-color: #fff;
+            padding: 30px;
+            margin-top: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        section p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        .bio {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .bio img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            margin-right: 20px;
+        }
+
+        .bio div {
+            flex: 1;
+        }
+
+        footer {
+            background-color: #2a8baf;
+            color: #fff;
+            padding: 15px;
+            text-align: center;
+            margin-top: 40px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Bem-vindo ao Meu Site Acessível</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h2>Início</h2>
+            <p>Bem-vindo ao meu site pessoal! Aqui você vai encontrar informações sobre mim e o que faço.</p>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <div class="bio">
+                <img src="https://via.placeholder.com/250" alt="Foto de João Silva">
+                <div>
+                    <p><strong>Nome:</strong> João Silva</p>
+                    <p><strong>Idade:</strong> 29 anos</p>
+                    <p><strong>Profissão:</strong> Desenvolvedor Web</p>
+                    <p><strong>Hobbies:</strong> Programação, Fotografia, Viagens, Leitura</p>
+                    <p><strong>Descrição:</strong> Sou um desenvolvedor apaixonado por tecnologia, especialmente pelo universo da web. Tenho mais de 5 anos de experiência criando sites acessíveis, dinâmicos e intuitivos. Adoro aprender novas linguagens de programação e sempre busco soluções criativas para desafios tecnológicos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Entre em Contato</h2>
+            <p>Se você deseja entrar em contato, me envie uma mensagem através do e-mail abaixo:</p>
+            <p><strong>Email:</strong> joao.silva@example.com</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 João Silva - Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            console.log("Site carregado e pronto!");
+        });
+    </script>
+</body>
+
+</html>
